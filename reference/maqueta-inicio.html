@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>e-mylover · Maqueta de Inicio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="heart" viewBox="0 0 100 100">
+    <!-- Aproximación del sticker: en la app se usa public/heart.svg -->
+    <path d="M50 88C10 60 2 32 20 17c12-9 24-4 30 7 6-11 18-16 30-7 18 15 10 44-30 71z" transform="translate(5 3)" fill="#d79ac8" stroke="#2a2438" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M50 88C10 60 2 32 20 17c12-9 24-4 30 7 6-11 18-16 30-7 18 15 10 44-30 71z" fill="#edb5d8" stroke="#2a2438" stroke-width="4" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="#2a2438" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<main class="board">
+  <h1>Inicio · tres estados</h1>
+  <p class="note">Maqueta a 390 px. Las ilustraciones son marcadores de color y los textos de la carta son de ejemplo. Los pétalos aquí son una muestra fija; en la app son un canvas.</p>
+
+  <div class="row">
+
+    <!-- ============ 1 · CARTA CERRADA ============ -->
+    <figure>
+      <figcaption>1 · Carta cerrada</figcaption>
+      <div class="phone">
+        <header class="hdr">
+          <div class="brand"><svg aria-hidden="true"><use href="#heart"/></svg>e-mylover</div>
+          <button class="icon-btn" aria-label="Abrir menú"><svg width="24" height="24" aria-hidden="true"><use href="#menu"/></svg></button>
+        </header>
+
+        <div class="page">
+          <section aria-label="Fotos">
+            <div class="carousel">
+              <div class="slide s1">Ilustración 1</div>
+              <div class="slide s2">Ilustración 2</div>
+              <div class="slide s3">Ilustración 3</div>
+            </div>
+            <div class="dots" role="group" aria-label="Elegir imagen">
+              <button class="dot on" aria-label="Imagen 1" aria-current="true"><i></i></button>
+              <button class="dot" aria-label="Imagen 2"><i></i></button>
+              <button class="dot" aria-label="Imagen 3"><i></i></button>
+              <button class="dot" aria-label="Imagen 4"><i></i></button>
+              <button class="dot" aria-label="Imagen 5"><i></i></button>
+            </div>
+          </section>
+
+          <section class="letter-closed" aria-label="Carta">
+            <svg aria-hidden="true"><use href="#heart"/></svg>
+            <h2>Una carta para ti</h2>
+            <p class="muted">Ábrela cuando estés lista.</p>
+            <button class="btn btn-lg">Abrir carta</button>
+          </section>
+        </div>
+      </div>
+    </figure>
+
+    <!-- ============ 2 · LEYENDO ============ -->
+    <figure>
+      <figcaption>2 · Leyendo (escribiéndose)</figcaption>
+      <div class="phone">
+        <header class="hdr">
+          <div class="brand"><svg aria-hidden="true"><use href="#heart"/></svg>e-mylover</div>
+          <button class="icon-btn" aria-label="Abrir menú"><svg width="24" height="24" aria-hidden="true"><use href="#menu"/></svg></button>
+        </header>
+
+        <div class="page">
+          <article class="paper" aria-live="off">
+            <h2>Para mi amor</h2>
+            <p>Hay días en los que pienso en la primera vez que hablamos, y todavía me sorprende lo fácil que fue.</p>
+            <p>Llegué tarde con esta carta, pero no con lo que siento. Quise escribirla con calma, sin apuro, <span class="caret" aria-hidden="true"></span></p>
+          </article>
+        </div>
+
+        <div class="bar">
+          <button class="btn btn-secondary">Pausar</button>
+          <button class="btn btn-secondary">Saltar</button>
+        </div>
+      </div>
+    </figure>
+
+    <!-- ============ 3 · TERMINADA ============ -->
+    <figure>
+      <figcaption>3 · Terminada (pétalos, cumpleaños y regalo)</figcaption>
+      <div class="phone">
+        <header class="hdr">
+          <div class="brand"><svg aria-hidden="true"><use href="#heart"/></svg>e-mylover</div>
+          <button class="icon-btn" aria-label="Abrir menú"><svg width="24" height="24" aria-hidden="true"><use href="#menu"/></svg></button>
+        </header>
+
+        <div class="petals" aria-hidden="true">
+          <span class="petal" style="left:30px;top:16px;transform:rotate(20deg)"></span>
+          <span class="petal" style="left:120px;top:64px;transform:rotate(-30deg);background:#f4c6e0"></span>
+          <span class="petal" style="left:210px;top:24px;transform:rotate(70deg);background:#e39cc7"></span>
+          <span class="petal" style="left:290px;top:120px;transform:rotate(10deg)"></span>
+          <span class="petal" style="left:70px;top:200px;transform:rotate(-60deg);background:#f4c6e0"></span>
+          <span class="petal" style="left:330px;top:260px;transform:rotate(40deg);background:#e39cc7"></span>
+        </div>
+
+        <div class="page">
+          <article class="paper">
+            <h2>Para mi amor</h2>
+            <p>Hay días en los que pienso en la primera vez que hablamos, y todavía me sorprende lo fácil que fue.</p>
+            <p>Llegué tarde con esta carta, pero no con lo que siento.</p>
+            <p>Gracias por la paciencia, por las canciones y por reírte conmigo.</p>
+            <p>Quiero seguir aprendiendo contigo, un día a la vez.</p>
+            <p class="sign">Con todo mi cariño</p>
+          </article>
+
+          <button class="btn btn-secondary" style="align-self:center">Reproducir música</button>
+
+          <section class="stack" aria-label="Cumpleaños">
+            <h2 class="birthday">Feliz cumpleaños</h2>
+            <p class="center">Es tarde, pero llegó con cariño. Elige el regalo que más te guste.</p>
+          </section>
+
+          <fieldset class="opts" aria-label="Elige tu regalo">
+            <label class="opt"><span class="radio"></span>Discord Nitro</label>
+            <label class="opt on"><span class="radio"></span>Juego de Steam</label>
+            <label class="opt"><span class="radio"></span>Tarjeta de regalo de Google Play</label>
+            <label class="opt"><span class="radio"></span>Lo que tú quieras</label>
+          </fieldset>
+
+          <div class="field">
+            <label for="detalle">¿Qué juego quieres?</label>
+            <input id="detalle" class="input" value="Stardew Valley" maxlength="120">
+            <div class="hint"><span>Si cambias tu elección, el plazo de una semana se reinicia.</span><span>14/120</span></div>
+          </div>
+
+          <div class="stack" style="align-items:center">
+            <button class="btn btn-lg">Guardar elección</button>
+            <button class="btn btn-secondary btn-lg">Ver estadísticas</button>
+          </div>
+
+          <div class="card">
+            <h3>Tu elección: Juego de Steam</h3>
+            <p class="muted">Te quedan 6 días 22 h</p>
+          </div>
+        </div>
+      </div>
+    </figure>
+
+  </div>
+</main>
+
+</body>
+</html>

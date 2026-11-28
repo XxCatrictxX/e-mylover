@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>e-mylover · Maqueta de Estadísticas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="heart" viewBox="0 0 100 100">
+    <!-- Aproximación del sticker: en la app se usa public/heart.svg -->
+    <path d="M50 88C10 60 2 32 20 17c12-9 24-4 30 7 6-11 18-16 30-7 18 15 10 44-30 71z" transform="translate(5 3)" fill="#d79ac8" stroke="#2a2438" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M50 88C10 60 2 32 20 17c12-9 24-4 30 7 6-11 18-16 30-7 18 15 10 44-30 71z" fill="#edb5d8" stroke="#2a2438" stroke-width="4" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="#2a2438" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z" fill="none" stroke="#2a2438" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<main class="board">
+  <h1>Estadísticas</h1>
+  <p class="note">Izquierda: vista de ella. Derecha: vista de él con el formulario de conflictos. Cifras de ejemplo calculadas al 26/11/2026. El corazón aparece en su tamaño final (progreso 0,84).</p>
+
+  <div class="row">
+
+    <!-- ============ Vista de ella ============ -->
+    <figure>
+      <figcaption>Vista de ella</figcaption>
+      <div class="phone">
+        <header class="hdr">
+          <div class="brand"><svg aria-hidden="true"><use href="#heart"/></svg>e-mylover</div>
+          <button class="icon-btn" aria-label="Abrir menú"><svg width="24" height="24" aria-hidden="true"><use href="#menu"/></svg></button>
+        </header>
+
+        <div class="page">
+          <h1 class="page-title">Nuestro tiempo</h1>
+
+          <section class="card" aria-label="Tiempo juntos">
+            <div class="timer" role="timer" aria-label="Tiempo juntos">
+              <div><b>0</b><span>años</span></div>
+              <div><b>10</b><span>meses</span></div>
+              <div><b>4</b><span>días</span></div>
+              <div><b>6</b><span>horas</span></div>
+              <div><b>58</b><span>minutos</span></div>
+              <div><b>12</b><span>segundos</span></div>
+            </div>
+            <p class="total">Llevamos 308 días juntos</p>
+          </section>
+
+          <section aria-label="Cuenta regresiva">
+            <div class="count"><span>Tu cumpleaños</span><b>290 días</b></div>
+            <div class="count"><span>Mi cumpleaños</span><b>131 días</b></div>
+            <div class="count"><span>Nuestro mesversario</span><b>26 días</b></div>
+          </section>
+
+          <section class="stack" aria-label="Conflictos">
+            <h2 class="section-title">Conflictos</h2>
+            <div class="summary">
+              <div><b>2</b><span class="small muted">en total</span></div>
+              <div><b>40</b><span class="small muted">días desde el último</span></div>
+            </div>
+
+            <article class="card card-plain conflict">
+              <p class="date">14 de octubre de 2026</p>
+              <h3>Un malentendido por mensajes</h3>
+              <p>Texto de ejemplo: cada uno entendió algo distinto.</p>
+              <div class="learned"><strong>Lo que aprendimos</strong>Preguntar antes de suponer.</div>
+            </article>
+
+            <article class="card card-plain conflict">
+              <p class="date">2 de marzo de 2026</p>
+              <h3>Planes que se cruzaron</h3>
+              <p>Texto de ejemplo: una salida que se canceló a último momento.</p>
+              <div class="learned"><strong>Lo que aprendimos</strong>Avisar con tiempo.</div>
+            </article>
+          </section>
+
+          <section class="stack center" aria-label="Corazón">
+            <h2 class="section-title">Nuestro corazón</h2>
+            <div class="heart-wrap"><svg aria-hidden="true"><use href="#heart"/></svg></div>
+            <p>Nivel 102 de 121</p>
+            <p class="muted small">Falta 1 día para que crezca.</p>
+          </section>
+        </div>
+      </div>
+    </figure>
+
+    <!-- ============ Vista de él ============ -->
+    <figure>
+      <figcaption>Vista de él · gestión de conflictos</figcaption>
+      <div class="phone">
+        <header class="hdr">
+          <div class="brand"><svg aria-hidden="true"><use href="#heart"/></svg>e-mylover</div>
+          <button class="icon-btn" aria-label="Abrir menú"><svg width="24" height="24" aria-hidden="true"><use href="#menu"/></svg></button>
+        </header>
+
+        <div class="page">
+          <section class="stack" aria-label="Conflictos">
+            <h2 class="section-title">Conflictos</h2>
+
+            <form class="card stack" onsubmit="return false">
+              <h3>Nuevo conflicto</h3>
+              <div class="field"><label for="f">Fecha</label><input id="f" class="input" type="date" value="2026-11-26"></div>
+              <div class="field"><label for="t">Título</label><input id="t" class="input" placeholder="¿Qué pasó, en pocas palabras?"></div>
+              <div class="field"><label for="d">Descripción</label><textarea id="d" class="input"></textarea></div>
+              <div class="field"><label for="l">Lo que aprendimos</label><textarea id="l" class="input"></textarea></div>
+              <button class="btn" style="align-self:flex-start">Guardar conflicto</button>
+            </form>
+
+            <article class="card card-plain conflict">
+              <p class="date">14 de octubre de 2026</p>
+              <h3>Un malentendido por mensajes</h3>
+              <p>Texto de ejemplo: cada uno entendió algo distinto.</p>
+              <div class="learned"><strong>Lo que aprendimos</strong>Preguntar antes de suponer.</div>
+              <div class="row-actions">
+                <button class="icon-btn" aria-label="Editar conflicto"><svg width="24" height="24" aria-hidden="true"><use href="#edit"/></svg></button>
+                <button class="icon-btn" aria-label="Eliminar conflicto"><svg width="24" height="24" aria-hidden="true"><use href="#trash"/></svg></button>
+              </div>
+            </article>
+          </section>
+        </div>
+      </div>
+    </figure>
+
+  </div>
+</main>
+
+</body>
+</html>

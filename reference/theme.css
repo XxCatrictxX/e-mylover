@@ -1,0 +1,184 @@
+/* e-mylover · tokens de diseño (Tailwind CSS v4)
+   Pegar en src/index.css, justo después de: @import "tailwindcss"; */
+
+@theme {
+  /* ---------- Color ----------
+     Se limpia la paleta por defecto: así ningún componente puede usar un color que no esté aquí. */
+  --color-*: initial;
+
+  --color-surface: #fbf8fc;        /* Papel: fondo de página */
+  --color-ink: #2a2438;            /* Tinta: texto y trazo */
+  --color-ink-soft: #5b5470;       /* Tinta suave: texto secundario */
+  --color-sky: #bfe3f5;            /* Celeste */
+  --color-sky-soft: #eaf5fb;       /* Celeste claro: tarjetas */
+  --color-accent: #edb5d8;         /* Rosa Lover: botón principal, corazón */
+  --color-accent-soft: #fbeaf4;    /* Rosa claro: carta cerrada, selección */
+  --color-accent-ink: #a8386f;     /* Frambuesa: texto/enlace sobre Papel */
+  --color-sky-ink: #1f6c9c;        /* Azul profundo: texto/foco sobre Papel */
+
+  --color-line: #e3dcec;           /* Divisor decorativo */
+  --color-line-strong: #8a83a0;    /* Borde de campos y controles (3.4:1 sobre Papel) */
+
+  --color-error: #b3261e;
+  --color-error-soft: #fbe6e4;
+  --color-success: #26704f;
+  --color-success-soft: #e4f4ec;
+  --color-disabled: #ece8ef;
+  --color-disabled-ink: #6e6880;
+
+  --color-scrim: rgb(42 36 56 / 0.4);   /* fondo detrás del menú */
+
+  /* Carta: único lugar con degradé */
+  --color-letter-sky: #d2eaf8;
+  --color-letter-mid: #f3e6f3;
+  --color-letter-rose: #fbe3f0;
+
+  /* Pétalos (canvas) */
+  --color-petal-1: #edb5d8;
+  --color-petal-2: #f4c6e0;
+  --color-petal-3: #e39cc7;
+
+  /* ---------- Tipografía ---------- */
+  --font-sans: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+
+  /* Mínimo 14 px: xs queda igual que sm para que no se use texto más pequeño */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 0.875rem;             /* 14/20 */
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1.0625rem;          /* 17/28 */
+  --text-base--line-height: 1.75rem;
+  --text-lg: 1.25rem;              /* 20/30 */
+  --text-lg--line-height: 1.875rem;
+  --text-xl: 1.5rem;               /* 24/32 (serif) */
+  --text-xl--line-height: 2rem;
+  --text-2xl: 1.875rem;            /* 30/38 (serif) */
+  --text-2xl--line-height: 2.375rem;
+  --text-3xl: 2.5rem;              /* 40/44 (cifras del cronómetro) */
+  --text-3xl--line-height: 2.75rem;
+  --text-letter: 1.1875rem;        /* 19/34 (texto de la carta) */
+  --text-letter--line-height: 2.125rem;
+
+  /* ---------- Espaciado ---------- */
+  --spacing: 0.25rem;              /* base de 4 px */
+  --spacing-gutter: 1.25rem;       /* margen lateral de página: 20 px */
+  --spacing-header: 3.5rem;        /* alto del header: 56 px */
+  --spacing-tap: 2.75rem;          /* área táctil mínima: 44 px */
+
+  /* ---------- Radios (cambian según jerarquía) ---------- */
+  --radius-chip: 0.75rem;          /* 12: etiquetas pequeñas */
+  --radius-field: 1rem;            /* 16: campos, opciones, pines */
+  --radius-card: 1.5rem;           /* 24: tarjetas e imágenes */
+  --radius-letter: 2rem;           /* 32: la carta */
+  --radius-sheet: 1.75rem;         /* 28: hoja del menú (solo arriba) */
+  --radius-pill: 9999px;           /* botones */
+
+  /* ---------- Sombras ---------- */
+  --shadow-*: initial;
+  --shadow-edge: 0 2px 0 0 #2a2438;                              /* borde inferior de sticker (botón principal) */
+  --shadow-soft: 0 8px 24px -12px rgb(168 56 111 / 0.3);         /* sombra rosada, solo para la hoja y la carta */
+  --shadow-sheet: 0 -12px 32px -16px rgb(42 36 56 / 0.35);
+
+  /* ---------- Movimiento ---------- */
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --duration-quick: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 1200ms;
+
+  --animate-fade-in: fade-in 200ms var(--ease-soft) both;
+  --animate-sheet-up: sheet-up 250ms var(--ease-soft) both;
+  --animate-heart-pulse: heart-pulse 1.6s ease-in-out infinite;
+  --animate-heart-grow: heart-grow var(--duration-slow) var(--ease-soft) both;
+
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes sheet-up {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+  @keyframes heart-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.06); }
+  }
+  /* --heart-from y --heart-to se asignan en línea desde GrowingHeart */
+  @keyframes heart-grow {
+    from { transform: scale(var(--heart-from)); }
+    to { transform: scale(var(--heart-to)); }
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: var(--color-sky);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-sky-ink);
+    outline-offset: 3px;
+  }
+
+  /* "Reducir animaciones": useReducedMotion escribe data-reduce-motion="true|false" en <html>.
+     Antes de que cargue JS, manda la preferencia del sistema. */
+  html[data-reduce-motion='true'] *,
+  html[data-reduce-motion='true'] *::before,
+  html[data-reduce-motion='true'] *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html:not([data-reduce-motion='false']) *,
+    html:not([data-reduce-motion='false']) *::before,
+    html:not([data-reduce-motion='false']) *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* ---------- Utilidades propias ---------- */
+
+@utility bg-letter-sky {
+  background-image: linear-gradient(
+    180deg,
+    var(--color-letter-sky) 0%,
+    var(--color-letter-mid) 55%,
+    var(--color-letter-rose) 100%
+  );
+}
+
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@utility tap-target {
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+}
