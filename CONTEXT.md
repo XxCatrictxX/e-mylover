@@ -266,7 +266,7 @@ Variables de entorno (`.env.example`):
 
 ```
 VITE_SUPABASE_URL=
-SUPABASE_ANON_KEY=
+VITE_SUPABASE_ANON_KEY=
 VITE_SIGNUP_ENABLED=true
 ```
 
